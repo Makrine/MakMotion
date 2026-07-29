@@ -1,0 +1,28 @@
+# ESP-IDF / CMake build outputs
+build/
+managed_components/
+dependencies.lock
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config / secrets
+sdkconfig
+sdkconfig.old
+*.pem
+*.key
+*.crt
+
+# Python cache 
+__pycache__/
+*.py[cod]
