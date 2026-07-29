@@ -1,2 +1,11 @@
-idf_component_register(SRCS "main.c"
-                       INCLUDE_DIRS ".")
+idf_component_register(
+    SRCS
+        "main.c"
+        "drivers/bme280/bme280.c"
+        "platform/esp32/esp32_i2c.c"
+    INCLUDE_DIRS
+        "."
+        "drivers/bme280"
+        "hal/i2c"
+        "platform/esp32"
+)
