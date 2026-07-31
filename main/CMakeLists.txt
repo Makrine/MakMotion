@@ -3,9 +3,16 @@ idf_component_register(
         "main.c"
         "drivers/bme280/bme280.c"
         "platform/esp32/esp32_i2c.c"
+        "drivers/a3144/a3144.c"
+        "platform/esp32/esp32_a3144.c"
     INCLUDE_DIRS
         "."
         "drivers/bme280"
+        "drivers/a3144"
         "hal/i2c"
         "platform/esp32"
+    REQUIRES
+        "esp_driver_gpio"
+        "esp_driver_i2c"
+        "esp_timer"
 )

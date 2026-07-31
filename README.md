@@ -23,3 +23,7 @@ idf.py set-target esp32
 idf.py build flash monitor
 ```
 
+## Notes
+### Hall Effect Sensor
+
+first call update_pulse_time() and then get_speed(). The sensor itself can't measure time and requires the MCU to provide timestamps.

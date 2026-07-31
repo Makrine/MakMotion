@@ -1,4 +1,5 @@
 #include "../../hal/i2c/i2c.h"
+#include "esp32_i2c.h"
 #include "esp_log.h"
 #include "driver/i2c_master.h"
 #include "sdkconfig.h"
