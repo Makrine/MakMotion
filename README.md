@@ -11,6 +11,16 @@
 7. Discover I swapped SDA and SCL
 8. Continue development by adding features, optimizing power consumption, and fixing bugs.
 
+## Roadmap
+
+- [x] Implement wheel speed measurement using A3144 Hall effect sensor
+- [x] Add BME280 environmental sensor support
+- [ ] Integrate GPS module
+- [ ] Add SD card logging
+- [ ] Add maps
+- [ ] Develop display interface and UI
+- [ ] Port firmware to nRF52840
+
 ## Build
 
 This is for ESP32. Later I'll use Seeed Studio Xiao nrf52840
@@ -22,8 +32,3 @@ gen_idf
 idf.py set-target esp32
 idf.py build flash monitor
 ```
-
-## Notes
-### Hall Effect Sensor
-
-first call update_pulse_time() and then get_speed(). The sensor itself can't measure time and requires the MCU to provide timestamps.
