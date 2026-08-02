@@ -1,0 +1,31 @@
+/ {
+    aliases {
+        //my-button = &button_1;
+	my-hall-sensor = &hall_sensor;
+    };
+
+//     buttons {
+//         compatible = "gpio-keys";
+//         polling-mode;
+
+//         button_1: d0 {
+//             gpios = <&xiao_d 0 (GPIO_PULL_UP)>;
+//         };
+//     };
+
+    gpio_sensors {
+	compatible = "gpio-keys";
+	polling-mode;
+
+	hall_sensor: d0 {
+		gpios = <&xiao_d 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+	};
+    };
+};
+
+&i2c1 {
+    bme280: bme280@76 {
+        compatible = "bosch,bme280";
+        reg = <0x76>;
+    };
+};
