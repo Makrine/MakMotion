@@ -1,0 +1,7 @@
+# Create a new option in menuconfig
+config WHEEL_SENSOR
+    bool "Hall sensor support"
+    default n # set to disabled by default
+    depends on PRINTK && GPIO # make it dependent on PRINTK
+    help
+        adds hall sensor support

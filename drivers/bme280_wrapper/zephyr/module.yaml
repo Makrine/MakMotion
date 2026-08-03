@@ -1,0 +1,4 @@
+name: bme280_wrapper
+build:
+  cmake: .
+  kconfig: Kconfig

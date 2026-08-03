@@ -1,0 +1,7 @@
+# Create a new option in menuconfig
+config BME280_WRAPPER
+    bool "bme280 support"
+    default n # set to disabled by default
+    depends on PRINTK # make it dependent on PRINTK
+    help
+        adds hall sensor support

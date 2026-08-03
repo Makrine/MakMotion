@@ -50,7 +50,6 @@ void a3144_pulse_detected(a3144_t *sensor)
 
     // detect positive edge
     if(sensor->previous_state == 0 && sensor->current_state == 1) {
-        printk("Positive edge\n");
         int64_t now = get_now();
 
         sensor->previous_pulse_time = sensor->last_pulse_time;
@@ -71,7 +70,6 @@ uint32_t get_speed(a3144_t *sensor) {
     if (delta <= 0) { // if delta is invalid (negative or too large), return 0 speed
         return 0; // return 0 speed if delta is invalid
     }
-    printk("prev: %lld, last: %lld",sensor->previous_pulse_time, sensor->last_pulse_time);
 
     return (sensor->wheel_size_mm * 360000ULL) / delta;
     // float revolutions_per_second = 1.0f / (delta / 1000000.0f);

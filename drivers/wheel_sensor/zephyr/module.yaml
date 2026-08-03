@@ -1,0 +1,4 @@
+name: wheel_sensor
+build:
+  cmake: .
+  kconfig: Kconfig
